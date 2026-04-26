@@ -45,8 +45,8 @@ Personal portfolio website showcasing projects, skills & contact info
 
 📫 Connect With Me
 
-📧 Email: your-email@gmail.com
-💼 LinkedIn: your LinkedIn link here
+📧 Email: ishandilhara57@gmail.com
+💼 LinkedIn: 
 🌐 Portfolio: https://ishan123888.github.io/ishanekanayaka.github.io/
 🐙 GitHub: https://github.com/Ishan123888
 
