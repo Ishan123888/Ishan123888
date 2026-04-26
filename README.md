@@ -1,4 +1,3 @@
-මේක ඔයාගේ README file එකේ copy-paste කරන්න ready content — code නෙමෙයි, pure text/markdown details only:
 
 👋 Hi, I'm Ishan Dilhara Ekanayaka
 🎓 3rd Year IT Undergraduate @ SLIIT
